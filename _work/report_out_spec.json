@@ -1,0 +1,130 @@
+{
+ "body": {
+  "code_paras": 1,
+  "count": 54,
+  "ea": "宋体",
+  "firstLineChars": "248",
+  "line": "400",
+  "lineRule": "exact",
+  "size": 14.0
+ },
+ "caption": {
+  "count": 10,
+  "jc": "center",
+  "size": 10.5
+ },
+ "counts": {
+  "double_punct": 0,
+  "hanzi_all": 3689,
+  "hanzi_body": 3224,
+  "mixed_paren": 0
+ },
+ "cover": {
+  "detected": true,
+  "fields_found": [
+   "课程名称",
+   "项目名称",
+   "班级",
+   "专业",
+   "任课教师",
+   "学号",
+   "姓名",
+   "评语",
+   "年月日",
+   "说明",
+   "实践报告排版要求",
+   "实践目标包括四个层面"
+  ],
+  "fields_missing": [],
+  "line_style": "underline"
+ },
+ "figures": {
+  "appendix_figures": 0,
+  "captions": [
+   "图1-1",
+   "图1-2",
+   "图1-3",
+   "图1-4"
+  ],
+  "cited": [
+   "图1-3"
+  ],
+  "uncited": [
+   "图1-1",
+   "图1-2",
+   "图1-4"
+  ]
+ },
+ "file": "学号_姓名_第一部分实践报告.docx",
+ "heading": {
+  "l1": {
+   "bold": true,
+   "count": 4,
+   "ea": "黑体",
+   "size": 16.0
+  },
+  "l2": {
+   "bold": true,
+   "count": 5,
+   "ea": "黑体",
+   "size": 14.0
+  },
+  "style_names": [],
+  "style_only": 0,
+  "style_samples": []
+ },
+ "images": 5,
+ "layout": {
+  "firstline_big": 1,
+  "firstline_over": 0,
+  "heading_with_indent": 0,
+  "ind_conflict": [],
+  "scanned": {
+   "images": 5,
+   "paragraphs": 108,
+   "tables": 3,
+   "textboxes": 0
+  },
+  "tbl_over": [],
+  "text_width": 8504
+ },
+ "outline_inherited": [],
+ "outline_missing": [],
+ "page_field_parts": [
+  "word/footer2.xml"
+ ],
+ "page_split_ok": false,
+ "paragraphs": 108,
+ "ppr_order_bad": [],
+ "samples": {
+  "double_punct": [],
+  "mixed_paren": [],
+  "outline_inherited": [],
+  "outline_missing": []
+ },
+ "sect": [
+  {
+   "pgnum_start": null
+  },
+  {
+   "pgnum_start": "1"
+  },
+  {
+   "pgnum_start": "1"
+  }
+ ],
+ "sections": 3,
+ "tables": 3,
+ "toc": {
+  "entries": 0,
+  "leader": null,
+  "line": null,
+  "size": null,
+  "tab_pos": null
+ },
+ "unrecognized": {
+  "caption_like": [],
+  "count": 0,
+  "textboxes": 0
+ }
+}

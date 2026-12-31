@@ -1,0 +1,8 @@
+[server]
+address = "127.0.0.1"
+port = 8501
+showEmailPrompt = false
+headless = false
+
+[browser]
+gatherUsageStats = false

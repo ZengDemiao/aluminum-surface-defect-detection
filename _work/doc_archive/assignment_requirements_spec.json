@@ -1,0 +1,113 @@
+{
+ "body": {
+  "code_paras": 5,
+  "count": 38,
+  "ea": "宋体",
+  "firstLineChars": null,
+  "line": "408",
+  "lineRule": "auto",
+  "size": 12.0
+ },
+ "caption": {
+  "count": 0,
+  "jc": null,
+  "size": null
+ },
+ "counts": {
+  "double_punct": 0,
+  "hanzi_all": 2493,
+  "hanzi_body": 2351,
+  "mixed_paren": 0
+ },
+ "cover": {
+  "detected": true,
+  "fields_found": [
+   "任务方向自选",
+   "以下数据集不再使用",
+   "可参考的优化方向包括"
+  ],
+  "fields_missing": [],
+  "line_style": "border"
+ },
+ "figures": {
+  "appendix_figures": 0,
+  "captions": [],
+  "cited": [],
+  "uncited": []
+ },
+ "file": "《人工智能基础》期末大作业要求（2026-2027-1）.docx",
+ "heading": {
+  "l1": {
+   "bold": true,
+   "count": 6,
+   "ea": "黑体",
+   "size": 16.0
+  },
+  "l2": {
+   "bold": true,
+   "count": 14,
+   "ea": "黑体",
+   "size": 13.5
+  },
+  "style_names": [],
+  "style_only": 0,
+  "style_samples": []
+ },
+ "images": 1,
+ "layout": {
+  "firstline_big": 0,
+  "firstline_over": 0,
+  "heading_with_indent": 0,
+  "ind_conflict": [],
+  "scanned": {
+   "images": 1,
+   "paragraphs": 64,
+   "tables": 3,
+   "textboxes": 0
+  },
+  "tbl_over": [],
+  "text_width": 8958
+ },
+ "outline_inherited": [],
+ "outline_missing": [],
+ "page_field_parts": [
+  "word/footer1.xml"
+ ],
+ "page_split_ok": false,
+ "paragraphs": 64,
+ "ppr_order_bad": [],
+ "samples": {
+  "double_punct": [],
+  "mixed_paren": [],
+  "outline_inherited": [],
+  "outline_missing": []
+ },
+ "sect": [
+  {
+   "pgnum_start": null
+  }
+ ],
+ "sections": 1,
+ "tables": 3,
+ "toc": {
+  "entries": 0,
+  "leader": null,
+  "line": null,
+  "size": null,
+  "tab_pos": null
+ },
+ "unrecognized": {
+  "caption_like": [
+   [
+    13,
+    "图像分类可选水果分类、花卉分类、垃圾分类、动物识别等；文本分类可选情感分析、新闻"
+   ],
+   [
+    39,
+    "图 1　界面化应用参考样例：垃圾分类识别与大模型投放建议（界面示意，学生可按自己"
+   ]
+  ],
+  "count": 2,
+  "textboxes": 0
+ }
+}

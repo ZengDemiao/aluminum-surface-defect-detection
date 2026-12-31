@@ -1,0 +1,115 @@
+{
+ "body": {
+  "code_paras": 3,
+  "count": 26,
+  "ea": "宋体",
+  "firstLineChars": null,
+  "line": "400",
+  "lineRule": "exact",
+  "size": 14.0
+ },
+ "caption": {
+  "count": 0,
+  "jc": null,
+  "size": null
+ },
+ "counts": {
+  "double_punct": 0,
+  "hanzi_all": 1660,
+  "hanzi_body": 1600,
+  "mixed_paren": 0
+ },
+ "cover": {
+  "detected": false,
+  "fields_found": [
+   "业务需求包括"
+  ],
+  "fields_missing": [],
+  "line_style": "none"
+ },
+ "figures": {
+  "appendix_figures": 0,
+  "captions": [],
+  "cited": [],
+  "uncited": []
+ },
+ "file": "人工智能应用典型场景案例.docx",
+ "heading": {
+  "l1": {
+   "bold": true,
+   "count": 8,
+   "ea": "黑体",
+   "size": 16.0
+  },
+  "l2": {
+   "bold": null,
+   "count": 0,
+   "ea": null,
+   "size": null
+  },
+  "style_names": [],
+  "style_only": 0,
+  "style_samples": []
+ },
+ "images": 1,
+ "layout": {
+  "firstline_big": 0,
+  "firstline_over": 0,
+  "heading_with_indent": 0,
+  "ind_conflict": [],
+  "scanned": {
+   "images": 1,
+   "paragraphs": 38,
+   "tables": 3,
+   "textboxes": 0
+  },
+  "tbl_over": [],
+  "text_width": 8958
+ },
+ "outline_inherited": [],
+ "outline_missing": [],
+ "page_field_parts": [
+  "word/footer1.xml"
+ ],
+ "page_split_ok": false,
+ "paragraphs": 38,
+ "ppr_order_bad": [],
+ "samples": {
+  "double_punct": [],
+  "mixed_paren": [],
+  "outline_inherited": [],
+  "outline_missing": []
+ },
+ "sect": [
+  {
+   "pgnum_start": null
+  }
+ ],
+ "sections": 1,
+ "tables": 3,
+ "toc": {
+  "entries": 0,
+  "leader": null,
+  "line": null,
+  "size": null,
+  "tab_pos": null
+ },
+ "unrecognized": {
+  "caption_like": [
+   [
+    11,
+    "表1  模型与应用关键配置"
+   ],
+   [
+    15,
+    "表2  最终测试集主要指标"
+   ],
+   [
+    19,
+    "图1  金属表面缺陷识别与智能分析系统界面"
+   ]
+  ],
+  "count": 3,
+  "textboxes": 0
+ }
+}

@@ -1,0 +1,46 @@
+{
+  "task": "single_label_image_classification",
+  "labeled_train_images": 2386,
+  "official_unlabeled_test_images": 1440,
+  "num_classes": 13,
+  "class_to_id": {
+    "不导电": 0,
+    "擦花": 1,
+    "桔皮": 2,
+    "漏底": 3,
+    "起坑": 4,
+    "碰伤": 5,
+    "碰凹": 6,
+    "横条压凹": 7,
+    "脏点": 8,
+    "涂层开裂": 9,
+    "凸粉": 10,
+    "其他": 11,
+    "无瑕疵样本": 12
+  },
+  "class_counts": {
+    "不导电": 39,
+    "擦花": 165,
+    "桔皮": 90,
+    "漏底": 388,
+    "起坑": 54,
+    "碰伤": 77,
+    "碰凹": 20,
+    "横条压凹": 47,
+    "脏点": 209,
+    "涂层开裂": 35,
+    "凸粉": 104,
+    "其他": 140,
+    "无瑕疵样本": 1018
+  },
+  "missing_classes": [],
+  "train_by_archive": {
+    "guangdong_round1_train1_20180903.zip": 250,
+    "guangdong_round1_train2_20180916.zip": 2136
+  },
+  "test_by_archive": {
+    "guangdong_round1_test_a_20180916.zip": 440,
+    "guangdong_round1_test_b_20181009.zip": 1000
+  },
+  "note": "以实际压缩包统计为准；不要直接沿用网页上的旧统计数字。"
+}

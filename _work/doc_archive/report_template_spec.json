@@ -1,0 +1,138 @@
+{
+ "body": {
+  "code_paras": 0,
+  "count": 33,
+  "ea": "黑体",
+  "firstLineChars": "248",
+  "line": "400",
+  "lineRule": "exact",
+  "size": 14.0
+ },
+ "caption": {
+  "count": 0,
+  "jc": null,
+  "size": null
+ },
+ "counts": {
+  "double_punct": 0,
+  "hanzi_all": 341,
+  "hanzi_body": 341,
+  "mixed_paren": 0
+ },
+ "cover": {
+  "detected": true,
+  "fields_found": [
+   "课程名称",
+   "项目名称",
+   "班级",
+   "专业",
+   "任课教师",
+   "学号",
+   "姓名",
+   "评语",
+   "年月日",
+   "说明",
+   "实践报告排版要求"
+  ],
+  "fields_missing": [],
+  "line_style": "underline"
+ },
+ "figures": {
+  "appendix_figures": 0,
+  "captions": [],
+  "cited": [],
+  "uncited": []
+ },
+ "file": "学生实践报告模板.docx",
+ "heading": {
+  "l1": {
+   "bold": null,
+   "count": 0,
+   "ea": null,
+   "size": null
+  },
+  "l2": {
+   "bold": null,
+   "count": 0,
+   "ea": null,
+   "size": null
+  },
+  "style_names": [],
+  "style_only": 0,
+  "style_samples": []
+ },
+ "images": 1,
+ "layout": {
+  "firstline_big": 1,
+  "firstline_over": 0,
+  "heading_with_indent": 0,
+  "ind_conflict": [
+   {
+    "chars_as_twips": 420,
+    "firstLine": 562,
+    "firstLineChars": 200,
+    "para": 86,
+    "text": ""
+   }
+  ],
+  "scanned": {
+   "images": 1,
+   "paragraphs": 87,
+   "tables": 0,
+   "textboxes": 0
+  },
+  "tbl_over": [],
+  "text_width": 8504
+ },
+ "outline_inherited": [],
+ "outline_missing": [
+  65,
+  67,
+  69,
+  72,
+  74
+ ],
+ "page_field_parts": [
+  "word/footer2.xml"
+ ],
+ "page_split_ok": false,
+ "paragraphs": 87,
+ "ppr_order_bad": [],
+ "samples": {
+  "double_punct": [],
+  "mixed_paren": [],
+  "outline_inherited": [],
+  "outline_missing": [
+   "2.1 数据集",
+   "2.2.数据预处理",
+   "2.3模型设计与训练",
+   "2.4模型评估",
+   "2.5实验结果展示"
+  ]
+ },
+ "sect": [
+  {
+   "pgnum_start": null
+  },
+  {
+   "pgnum_start": "1"
+  },
+  {
+   "pgnum_start": "1"
+  }
+ ],
+ "sections": 3,
+ "tables": 0,
+ "toc": {
+  "entries": 0,
+  "leader": null,
+  "line": null,
+  "size": null,
+  "tab_pos": null
+ },
+ "unrecognized": {
+  "caption_like": [],
+  "count": 0,
+  "textboxes": 0
+ }
+}
