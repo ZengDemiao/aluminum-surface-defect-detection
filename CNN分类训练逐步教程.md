@@ -1,8 +1,16 @@
-# 从 LabelImg 目标检测转到 CNN 图像分类：环境、预处理与训练逐步教程
+<h1 align="center">🧠 CNN 图像分类逐步教程</h1>
 
-这篇教程对应已经整理好的 2197 张铝型材图片。目标是从零跑通一个 **ResNet18 图像分类基线**，理解每一步在做什么，而不是只复制一段看不懂的代码。
+<p align="center">
+  <a href="https://pytorch.org/"><img src="https://img.shields.io/badge/PyTorch-Training-EE4C2C?style=flat&logo=pytorch&logoColor=white" alt="PyTorch"></a>
+  <a href="https://pytorch.org/vision/stable/models.html"><img src="https://img.shields.io/badge/Model-ResNet18-5C3EE8?style=flat" alt="ResNet18"></a>
+  <a href="https://www.python.org/"><img src="https://img.shields.io/badge/Python-3.10%2B-3776AB?style=flat&logo=python&logoColor=white" alt="Python"></a>
+</p>
 
-## 0. 先分清两个任务
+> 从 LabelImg 目标检测转到 CNN 图像分类：环境配置、预处理、迁移学习与训练评估逐步教程。
+
+这篇教程对应已经整理好的 **2197 张铝型材图片**。目标是从零跑通一个 **ResNet18 图像分类基线**，理解每一步在做什么，而不是只复制一段看不懂的代码。
+
+## 🧭 0. 先分清两个任务
 
 | 任务 | 标注方式 | 模型输出 | 典型工具 |
 | --- | --- | --- | --- |
@@ -21,7 +29,7 @@ label_id = 8
 
 > 编号更正：凸粉的实际 `label_id` 是 **10**，不是 8；8 是脏点。代码会从 CSV 自动读取映射，不建议手写编号。
 
-## 1. 第一步：配置独立 Python 环境
+## 💻 1. 第一步：配置独立 Python 环境
 
 **为什么先装环境？** 目前检查到用于数据整理的 Python 3.12.14 没有安装 PyTorch 和 torchvision。你的 Python 3.13 可以使用：PyTorch 2.11 官方兼容矩阵支持 Python 3.10～3.14，也有对应的 Windows 轮子。预处理中的 `ToTensor`、模型构建、反向传播都依赖这些包，所以现在不能直接运行训练代码。
 
@@ -86,7 +94,7 @@ GPU: NVIDIA GeForce RTX 4050 Laptop GPU
 
 如果 `CUDA available: False`，暂时也能用 CPU 跑通，但训练会很慢。先检查是否在激活 `.venv` 的终端里运行，以及安装时是否使用了 CUDA 软件源。
 
-## 2. 第二步：理解 CSV 标签和类别不均衡
+## 🏷️ 2. 第二步：理解 CSV 标签和类别不均衡
 
 在项目目录运行：
 
@@ -98,7 +106,7 @@ python -c "import pandas as pd; d=pd.read_csv('data/splits/train.csv'); print(d[
 
 当前训练集共 1406 张，类别数量不均衡，例如无瑕疵样本 652 张，而碰凹只有 4 张。第一版先普通训练，观察小类别表现；之后可以尝试 `--use-class-weights`。
 
-## 3. 第三步：Dataset——告诉程序“一张样本长什么样”
+## 🗂️ 3. 第三步：Dataset——告诉程序“一张样本长什么样”
 
 核心代码位于 `classifier_baseline.py` 的 `DefectDataset` 类。它的工作流程是：
 
@@ -143,7 +151,7 @@ labels: [16]
 
 含义是 16 张图、每张 3 个 RGB 通道、每张 256×256 像素，以及 16 个整数标签。
 
-## 4. 第四步：预处理——统一尺寸、转张量、归一化
+## 🖼️ 4. 第四步：预处理——统一尺寸、转张量、归一化
 
 ### 4.1 为什么统一尺寸？
 
@@ -186,7 +194,7 @@ transforms.ColorJitter(brightness=0.05, contrast=0.05)
 
 本教程使用整图缩放，不做随机裁剪，避免把图片边缘的瑕疵裁掉。后续如果发现小缺陷缩小后难以识别，再比较 320×320 或切块分类方案。
 
-## 5. 第五步：迁移学习——站在预训练模型肩膀上
+## 🚀 5. 第五步：迁移学习——站在预训练模型肩膀上
 
 从零训练 CNN 需要大量数据。我们只有 1406 张训练图片，因此使用 ImageNet 上预训练好的 ResNet18。
 
@@ -202,7 +210,7 @@ model.fc = nn.Linear(in_features, 13)
 
 原来的最后一层输出 1000 个 ImageNet 类别，现在输出本任务的 13 个缺陷类别。
 
-## 6. 第六步：理解训练循环
+## 🔁 6. 第六步：理解训练循环
 
 一个 epoch 表示模型完整看过一遍训练集。每一批数据依次执行：
 
@@ -224,7 +232,7 @@ optimizer.step()
 
 验证阶段使用 `torch.no_grad()`，只评估、不更新参数。脚本根据**验证集损失**保存最佳模型，而不是根据训练集准确率保存。
 
-## 7. 第七步：按顺序运行，不要一开始就看 test
+## 🧪 7. 第七步：按顺序运行，不要一开始就看 test
 
 ### 7.1 冒烟测试：先检查能否跑通
 
@@ -344,7 +352,7 @@ python classifier_baseline.py --image-size 256 --batch-size 32 --epochs 20 --num
 
 标签平滑和类别权重是两种不同实验，建议一次只改变一个因素，并先备份上一轮运行目录。
 
-## 8. 建议的实验顺序
+## 📈 8. 建议的实验顺序
 
 1. 256×256、ResNet18、普通交叉熵，建立基线；
 2. 查看验证集各类别召回率，判断小类别是否被忽略；
@@ -352,7 +360,7 @@ python classifier_baseline.py --image-size 256 --batch-size 32 --epochs 20 --num
 4. 比较 224 和 320 输入尺寸，观察小缺陷是否改善；
 5. 方案全部确定后，只用最终模型评估 test。
 
-## 9. 常见问题
+## 🩺 9. 常见问题
 
 ### ModuleNotFoundError: No module named 'torch'
 
