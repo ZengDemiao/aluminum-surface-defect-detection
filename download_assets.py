@@ -19,9 +19,9 @@ ASSETS = {
     "runs__resnet18_256_label_smoothing__best_resnet18.pt": (
         "runs/resnet18_256_label_smoothing/best_resnet18.pt"
     ),
-    "学号_姓名_第一部分_模型训练与优化.zip": "学号_姓名_第一部分_模型训练与优化.zip",
-    "第二部分_应用提交包_含课堂汇报PPT.zip": "第二部分_应用提交包_含课堂汇报PPT.zip",
-    "第二部分_应用提交包_答辩可用版.zip": "第二部分_应用提交包_答辩可用版.zip",
+    "part1_model_training_and_optimization.zip": "学号_姓名_第一部分_模型训练与优化.zip",
+    "part2_app_submission_with_ppt.zip": "第二部分_应用提交包_含课堂汇报PPT.zip",
+    "part2_app_submission_defense_ready.zip": "第二部分_应用提交包_答辩可用版.zip",
 }
 
 
